@@ -1,0 +1,19 @@
+{
+  "original_graph": {
+    "nodes": 20,
+    "edges": 21
+  },
+  "mst": {
+    "nodes": 2,
+    "edges": 1,
+    "total_weight": 1
+  },
+  "edges_in_mst": [
+    {
+      "from": 0,
+      "to": 23977,
+      "weight": 1
+    }
+  ],
+  "timestamp": "20250505_003458"
+}

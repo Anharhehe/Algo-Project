@@ -1,0 +1,370 @@
+Dijkstra Algorithm Trace
+Date: 2025-05-05 19:31:11
+==================================================
+
+Dijkstra's Shortest Path Trace from node 0
+Initialize priority queue with starting node: Queue = [(0, 0)]
+
+Step 1:
+Pop node 0 with distance 0 from queue
+Mark node 0 as visited
+Exploring neighbors of 0: [23977]
+  Found shorter path to 23977 with distance 1.0
+  Update queue: [(1.0, 23977)]
+
+Step 2:
+Pop node 23977 with distance 1.0 from queue
+Mark node 23977 as visited
+Exploring neighbors of 23977: [0, 29826, 29188, 25477, 13060, 5895, 8973, 30863, 14480, 31890, 19222, 27803, 69, 1966, 2939, 3147, 4422, 5631, 25679, 10111, 9212, 10081, 11305, 12114, 15313, 16972, 18520, 19375, 17127, 35828, 25285, 33206]
+  Node 0 already visited. Skip.
+  Found shorter path to 29826 with distance 2.0
+  Update queue: [(2.0, 29826)]
+  Found shorter path to 29188 with distance 2.0
+  Update queue: [(2.0, 29188), (2.0, 29826)]
+  Found shorter path to 25477 with distance 2.0
+  Update queue: [(2.0, 25477), (2.0, 29826), (2.0, 29188)]
+  Found shorter path to 13060 with distance 2.0
+  Update queue: [(2.0, 13060), (2.0, 25477), (2.0, 29188), (2.0, 29826)]
+  Found shorter path to 5895 with distance 2.0
+  Update queue: [(2.0, 5895), (2.0, 13060), (2.0, 29188), (2.0, 29826), (2.0, 25477)]
+  Found shorter path to 8973 with distance 2.0
+  Update queue: [(2.0, 5895), (2.0, 13060), (2.0, 8973), (2.0, 29826), (2.0, 25477), (2.0, 29188)]
+  Found shorter path to 30863 with distance 2.0
+  Update queue: [(2.0, 5895), (2.0, 13060), (2.0, 8973), (2.0, 29826), (2.0, 25477), (2.0, 29188), (2.0, 30863)]
+  Found shorter path to 14480 with distance 2.0
+  Update queue: [(2.0, 5895), (2.0, 13060), (2.0, 8973), (2.0, 14480), (2.0, 25477), (2.0, 29188), (2.0, 30863), (2.0, 29826)]
+  Found shorter path to 31890 with distance 2.0
+  Update queue: [(2.0, 5895), (2.0, 13060), (2.0, 8973), (2.0, 14480), (2.0, 25477), (2.0, 29188), (2.0, 30863), (2.0, 29826), (2.0, 31890)]
+  Found shorter path to 19222 with distance 2.0
+  Update queue: [(2.0, 5895), (2.0, 13060), (2.0, 8973), (2.0, 14480), (2.0, 19222), (2.0, 29188), (2.0, 30863), (2.0, 29826), (2.0, 31890), (2.0, 25477)]
+  Found shorter path to 27803 with distance 2.0
+  Update queue: [(2.0, 5895), (2.0, 13060), (2.0, 8973), (2.0, 14480), (2.0, 19222), (2.0, 29188), (2.0, 30863), (2.0, 29826), (2.0, 31890), (2.0, 25477), (2.0, 27803)]
+  Found shorter path to 69 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 13060), (2.0, 5895), (2.0, 14480), (2.0, 19222), (2.0, 8973), (2.0, 30863), (2.0, 29826), (2.0, 31890), (2.0, 25477), (2.0, 27803), (2.0, 29188)]
+  Found shorter path to 1966 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 13060), (2.0, 1966), (2.0, 14480), (2.0, 19222), (2.0, 5895), (2.0, 30863), (2.0, 29826), (2.0, 31890), (2.0, 25477), (2.0, 27803), (2.0, 29188), (2.0, 8973)]
+  Found shorter path to 2939 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 13060), (2.0, 1966), (2.0, 14480), (2.0, 19222), (2.0, 5895), (2.0, 2939), (2.0, 29826), (2.0, 31890), (2.0, 25477), (2.0, 27803), (2.0, 29188), (2.0, 8973), (2.0, 30863)]
+  Found shorter path to 3147 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 13060), (2.0, 1966), (2.0, 14480), (2.0, 19222), (2.0, 5895), (2.0, 2939), (2.0, 29826), (2.0, 31890), (2.0, 25477), (2.0, 27803), (2.0, 29188), (2.0, 8973), (2.0, 30863), (2.0, 3147)]
+  Found shorter path to 4422 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 13060), (2.0, 19222), (2.0, 5895), (2.0, 2939), (2.0, 14480), (2.0, 31890), (2.0, 25477), (2.0, 27803), (2.0, 29188), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826)]
+  Found shorter path to 5631 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 19222), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 31890), (2.0, 25477), (2.0, 27803), (2.0, 29188), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480)]
+  Found shorter path to 25679 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 19222), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 25679), (2.0, 25477), (2.0, 27803), (2.0, 29188), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890)]
+  Found shorter path to 10111 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 19222), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 25477), (2.0, 27803), (2.0, 29188), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679)]
+  Found shorter path to 9212 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 19222), (2.0, 27803), (2.0, 29188), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477)]
+  Found shorter path to 10081 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 27803), (2.0, 29188), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222)]
+  Found shorter path to 11305 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 11305), (2.0, 29188), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222), (2.0, 27803)]
+  Found shorter path to 12114 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 11305), (2.0, 29188), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222), (2.0, 27803), (2.0, 12114)]
+  Found shorter path to 15313 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 11305), (2.0, 15313), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222), (2.0, 27803), (2.0, 12114), (2.0, 29188)]
+  Found shorter path to 16972 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 11305), (2.0, 15313), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222), (2.0, 27803), (2.0, 12114), (2.0, 29188), (2.0, 16972)]
+  Found shorter path to 18520 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 11305), (2.0, 15313), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222), (2.0, 27803), (2.0, 12114), (2.0, 29188), (2.0, 16972), (2.0, 18520)]
+  Found shorter path to 19375 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 11305), (2.0, 15313), (2.0, 8973), (2.0, 30863), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222), (2.0, 27803), (2.0, 12114), (2.0, 29188), (2.0, 16972), (2.0, 18520), (2.0, 19375)]
+  Found shorter path to 17127 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 11305), (2.0, 15313), (2.0, 8973), (2.0, 17127), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222), (2.0, 27803), (2.0, 12114), (2.0, 29188), (2.0, 16972), (2.0, 18520), (2.0, 19375), (2.0, 30863)]
+  Found shorter path to 35828 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 11305), (2.0, 15313), (2.0, 8973), (2.0, 17127), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222), (2.0, 27803), (2.0, 12114), (2.0, 29188), (2.0, 16972), (2.0, 18520), (2.0, 19375), (2.0, 30863), (2.0, 35828)]
+  Found shorter path to 25285 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 11305), (2.0, 15313), (2.0, 8973), (2.0, 17127), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222), (2.0, 27803), (2.0, 12114), (2.0, 29188), (2.0, 16972), (2.0, 18520), (2.0, 19375), (2.0, 30863), (2.0, 35828), (2.0, 25285)]
+  Found shorter path to 33206 with distance 2.0
+  Update queue: [(2.0, 69), (2.0, 4422), (2.0, 1966), (2.0, 5631), (2.0, 9212), (2.0, 5895), (2.0, 2939), (2.0, 13060), (2.0, 10111), (2.0, 10081), (2.0, 11305), (2.0, 15313), (2.0, 8973), (2.0, 17127), (2.0, 3147), (2.0, 29826), (2.0, 14480), (2.0, 31890), (2.0, 25679), (2.0, 25477), (2.0, 19222), (2.0, 27803), (2.0, 12114), (2.0, 29188), (2.0, 16972), (2.0, 18520), (2.0, 19375), (2.0, 30863), (2.0, 35828), (2.0, 25285), (2.0, 33206)]
+
+Step 3:
+Pop node 69 with distance 2.0 from queue
+Mark node 69 as visited
+Exploring neighbors of 69: [27803, 23977]
+  No shorter path to 27803 found
+  Node 23977 already visited. Skip.
+
+Step 4:
+Pop node 1966 with distance 2.0 from queue
+Mark node 1966 as visited
+Exploring neighbors of 1966: [23977, 18520]
+  Node 23977 already visited. Skip.
+  No shorter path to 18520 found
+
+Step 5:
+Pop node 2939 with distance 2.0 from queue
+Mark node 2939 as visited
+Exploring neighbors of 2939: [31890, 27803, 23977]
+  No shorter path to 31890 found
+  No shorter path to 27803 found
+  Node 23977 already visited. Skip.
+
+Step 6:
+Pop node 3147 with distance 2.0 from queue
+Mark node 3147 as visited
+Exploring neighbors of 3147: [23977]
+  Node 23977 already visited. Skip.
+
+Step 7:
+Pop node 4422 with distance 2.0 from queue
+Mark node 4422 as visited
+Exploring neighbors of 4422: [27803, 23977, 18520]
+  No shorter path to 27803 found
+  Node 23977 already visited. Skip.
+  No shorter path to 18520 found
+
+Step 8:
+Pop node 5631 with distance 2.0 from queue
+Mark node 5631 as visited
+Exploring neighbors of 5631: [27803, 23977]
+  No shorter path to 27803 found
+  Node 23977 already visited. Skip.
+
+Step 9:
+Pop node 5895 with distance 2.0 from queue
+Mark node 5895 as visited
+Exploring neighbors of 5895: [11305, 31890, 30863, 23977]
+  No shorter path to 11305 found
+  No shorter path to 31890 found
+  No shorter path to 30863 found
+  Node 23977 already visited. Skip.
+
+Step 10:
+Pop node 8973 with distance 2.0 from queue
+Mark node 8973 as visited
+Exploring neighbors of 8973: [23977]
+  Node 23977 already visited. Skip.
+
+Step 11:
+Pop node 9212 with distance 2.0 from queue
+Mark node 9212 as visited
+Exploring neighbors of 9212: [29188, 25477, 31890, 19222, 23977, 17127]
+  No shorter path to 29188 found
+  No shorter path to 25477 found
+  No shorter path to 31890 found
+  No shorter path to 19222 found
+  Node 23977 already visited. Skip.
+  No shorter path to 17127 found
+
+Step 12:
+Pop node 10081 with distance 2.0 from queue
+Mark node 10081 as visited
+Exploring neighbors of 10081: [19222, 23977]
+  No shorter path to 19222 found
+  Node 23977 already visited. Skip.
+
+Step 13:
+Pop node 10111 with distance 2.0 from queue
+Mark node 10111 as visited
+Exploring neighbors of 10111: [27803, 23977]
+  No shorter path to 27803 found
+  Node 23977 already visited. Skip.
+
+Step 14:
+Pop node 11305 with distance 2.0 from queue
+Mark node 11305 as visited
+Exploring neighbors of 11305: [5895, 31890, 19222, 23977]
+  Node 5895 already visited. Skip.
+  No shorter path to 31890 found
+  No shorter path to 19222 found
+  Node 23977 already visited. Skip.
+
+Step 15:
+Pop node 12114 with distance 2.0 from queue
+Mark node 12114 as visited
+Exploring neighbors of 12114: [18562, 25477, 16390, 28824, 27803, 23977, 22443, 9007, 30767, 700, 26173, 352, 614, 3059, 7512, 20310, 27233, 30584, 2915, 8275]
+  Found shorter path to 18562 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562)]
+  No shorter path to 25477 found
+  Found shorter path to 16390 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390)]
+  Found shorter path to 28824 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824)]
+  No shorter path to 27803 found
+  Node 23977 already visited. Skip.
+  Found shorter path to 22443 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443)]
+  Found shorter path to 9007 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007)]
+  Found shorter path to 30767 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767)]
+  Found shorter path to 700 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700)]
+  Found shorter path to 26173 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700), (3.0, 26173)]
+  Found shorter path to 352 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700), (3.0, 26173), (3.0, 352)]
+  Found shorter path to 614 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700), (3.0, 26173), (3.0, 352), (3.0, 614)]
+  Found shorter path to 3059 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700), (3.0, 26173), (3.0, 352), (3.0, 614), (3.0, 3059)]
+  Found shorter path to 7512 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700), (3.0, 26173), (3.0, 352), (3.0, 614), (3.0, 3059), (3.0, 7512)]
+  Found shorter path to 20310 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700), (3.0, 26173), (3.0, 352), (3.0, 614), (3.0, 3059), (3.0, 7512), (3.0, 20310)]
+  Found shorter path to 27233 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700), (3.0, 26173), (3.0, 352), (3.0, 614), (3.0, 3059), (3.0, 7512), (3.0, 20310), (3.0, 27233)]
+  Found shorter path to 30584 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700), (3.0, 26173), (3.0, 352), (3.0, 614), (3.0, 3059), (3.0, 7512), (3.0, 20310), (3.0, 27233), (3.0, 30584)]
+  Found shorter path to 2915 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700), (3.0, 26173), (3.0, 352), (3.0, 614), (3.0, 3059), (3.0, 7512), (3.0, 20310), (3.0, 27233), (3.0, 30584), (3.0, 2915)]
+  Found shorter path to 8275 with distance 3.0
+  Update queue: [(2.0, 13060), (2.0, 14480), (2.0, 15313), (2.0, 25477), (2.0, 19222), (2.0, 16972), (2.0, 17127), (2.0, 29826), (2.0, 25679), (2.0, 19375), (2.0, 27803), (2.0, 29188), (2.0, 18520), (2.0, 30863), (2.0, 25285), (2.0, 33206), (2.0, 35828), (2.0, 31890), (3.0, 18562), (3.0, 16390), (3.0, 28824), (3.0, 22443), (3.0, 9007), (3.0, 30767), (3.0, 700), (3.0, 26173), (3.0, 352), (3.0, 614), (3.0, 3059), (3.0, 7512), (3.0, 20310), (3.0, 27233), (3.0, 30584), (3.0, 2915), (3.0, 8275)]
+
+Step 16:
+Pop node 13060 with distance 2.0 from queue
+Mark node 13060 as visited
+Exploring neighbors of 13060: [19222, 23977]
+  No shorter path to 19222 found
+  Node 23977 already visited. Skip.
+
+Step 17:
+Pop node 14480 with distance 2.0 from queue
+Mark node 14480 as visited
+Exploring neighbors of 14480: [23977]
+  Node 23977 already visited. Skip.
+
+Step 18:
+Pop node 15313 with distance 2.0 from queue
+Mark node 15313 as visited
+Exploring neighbors of 15313: [18562, 25477, 16390, 19222, 27803, 23977, 3059]
+  No shorter path to 18562 found
+  No shorter path to 25477 found
+  No shorter path to 16390 found
+  No shorter path to 19222 found
+  No shorter path to 27803 found
+  Node 23977 already visited. Skip.
+  No shorter path to 3059 found
+
+Step 19:
+Pop node 16972 with distance 2.0 from queue
+Mark node 16972 as visited
+Exploring neighbors of 16972: [23977]
+  Node 23977 already visited. Skip.
+
+Step 20:
+Pop node 17127 with distance 2.0 from queue
+Mark node 17127 as visited
+Exploring neighbors of 17127: [23977, 25679, 9212]
+  Node 23977 already visited. Skip.
+  No shorter path to 25679 found
+  Node 9212 already visited. Skip.
+
+Step 21:
+Pop node 18520 with distance 2.0 from queue
+Mark node 18520 as visited
+Exploring neighbors of 18520: [27803, 23977, 1966, 4422]
+  No shorter path to 27803 found
+  Node 23977 already visited. Skip.
+  Node 1966 already visited. Skip.
+  Node 4422 already visited. Skip.
+
+Step 22:
+Pop node 19222 with distance 2.0 from queue
+Mark node 19222 as visited
+Exploring neighbors of 19222: [18562, 29188, 25477, 13060, 16390, 30863, 31890, 27803, 3059, 9212, 10081, 11305, 15313, 2915, 19375, 23977, 8275, 35828, 33206, 22443, 27233]
+  No shorter path to 18562 found
+  No shorter path to 29188 found
+  No shorter path to 25477 found
+  Node 13060 already visited. Skip.
+  No shorter path to 16390 found
+  No shorter path to 30863 found
+  No shorter path to 31890 found
+  No shorter path to 27803 found
+  No shorter path to 3059 found
+  Node 9212 already visited. Skip.
+  Node 10081 already visited. Skip.
+  Node 11305 already visited. Skip.
+  Node 15313 already visited. Skip.
+  No shorter path to 2915 found
+  No shorter path to 19375 found
+  Node 23977 already visited. Skip.
+  No shorter path to 8275 found
+  No shorter path to 35828 found
+  No shorter path to 33206 found
+  No shorter path to 22443 found
+  No shorter path to 27233 found
+
+Step 23:
+Pop node 19375 with distance 2.0 from queue
+Mark node 19375 as visited
+Exploring neighbors of 19375: [19222, 23977]
+  Node 19222 already visited. Skip.
+  Node 23977 already visited. Skip.
+
+Step 24:
+Pop node 25285 with distance 2.0 from queue
+Mark node 25285 as visited
+Exploring neighbors of 25285: [31890, 23977]
+  No shorter path to 31890 found
+  Node 23977 already visited. Skip.
+
+Step 25:
+Pop node 25477 with distance 2.0 from queue
+Mark node 25477 as visited
+Exploring neighbors of 25477: [700, 27803, 25679, 9212, 12114, 15313, 19222, 23977, 31890, 35828]
+  No shorter path to 700 found
+  No shorter path to 27803 found
+  No shorter path to 25679 found
+  Node 9212 already visited. Skip.
+  Node 12114 already visited. Skip.
+  Node 15313 already visited. Skip.
+  Node 19222 already visited. Skip.
+  Node 23977 already visited. Skip.
+  No shorter path to 31890 found
+  No shorter path to 35828 found
+
+Step 26:
+Pop node 25679 with distance 2.0 from queue
+Mark node 25679 as visited
+Exploring neighbors of 25679: [25477, 23977, 17127]
+  Node 25477 already visited. Skip.
+  Node 23977 already visited. Skip.
+  Node 17127 already visited. Skip.
+
+Step 27:
+Pop node 27803 with distance 2.0 from queue
+Mark node 27803 as visited
+Exploring neighbors of 27803: [18562, 29188, 25477, 16390, 30863, 31890, 19222, 352, 18520, 69, 15313, 30584, 2939, 30767, 12114, 33206, 22443, 4422, 23977, 5631, 20310, 35828, 26173, 10111, 27233]
+  No shorter path to 18562 found
+  No shorter path to 29188 found
+  Node 25477 already visited. Skip.
+  No shorter path to 16390 found
+  No shorter path to 30863 found
+  No shorter path to 31890 found
+  Node 19222 already visited. Skip.
+  No shorter path to 352 found
+  Node 18520 already visited. Skip.
+  Node 69 already visited. Skip.
+  Node 15313 already visited. Skip.
+  No shorter path to 30584 found
+  Node 2939 already visited. Skip.
+  No shorter path to 30767 found
+  Node 12114 already visited. Skip.
+  No shorter path to 33206 found
+  No shorter path to 22443 found
+  Node 4422 already visited. Skip.
+  Node 23977 already visited. Skip.
+  Node 5631 already visited. Skip.
+  No shorter path to 20310 found
+  No shorter path to 35828 found
+  No shorter path to 26173 found
+  Node 10111 already visited. Skip.
+  No shorter path to 27233 found
+
+Step 28:
+Pop node 29188 with distance 2.0 from queue
+Mark node 29188 as visited
+Exploring neighbors of 29188: [27803, 9212, 19222, 23977, 31890]
+  Node 27803 already visited. Skip.
+  Node 9212 already visited. Skip.
+  Node 19222 already visited. Skip.
+  Node 23977 already visited. Skip.
+  No shorter path to 31890 found
+
+Step 29:
+Pop node 29826 with distance 2.0 from queue
+Target node 29826 reached. Algorithm terminated.

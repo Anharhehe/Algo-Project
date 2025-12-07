@@ -1,0 +1,11 @@
+Bellman-Ford Shortest Path Results
+========================================
+Generated at: 2025-05-04 23:02:44.251682
+
+Source Node: 123
+Target Node: 321
+Max Iterations: Default (V-1)
+Path Length: 3
+
+Path:
+123 -> 6724 -> 35773 -> 321

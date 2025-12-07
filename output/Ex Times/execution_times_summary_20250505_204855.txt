@@ -1,0 +1,11 @@
+Algorithm Execution Time Analysis
+Date: 2025-05-05 20:48:55
+
+Algorithm            Time (ms)       Time (s)  
+---------------------------------------------
+BFS                  0.16            0.0002    
+DFS                  0.16            0.0002    
+Dijkstra             0.70            0.0007    
+Bellman-Ford         0.64            0.0006    
+Prim                 1.13            0.0011    
+Kruskal              0.94            0.0009    

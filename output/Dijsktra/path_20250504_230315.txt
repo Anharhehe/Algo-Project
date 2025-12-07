@@ -1,0 +1,11 @@
+Dijkstra's Shortest Path Results
+==============================
+Generated at: 2025-05-04 23:03:15.251589
+
+Source Node: 123
+Target Node: 543
+Max Nodes to Expand: Unlimited
+Path Length: 5
+
+Path:
+123 -> 6724 -> 35773 -> 10402 -> 2105 -> 543

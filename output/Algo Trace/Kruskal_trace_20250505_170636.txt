@@ -1,0 +1,795 @@
+Kruskal Algorithm Trace
+Date: 2025-05-05 17:06:36
+==================================================
+
+Kruskal's MST Trace
+Sorted edges by weight: [(0, 23977, 1.0), (29826, 23977, 1.0), (29826, 31890, 1.0), (29826, 18163, 1.0), (29188, 27803, 1.0), (29188, 9212, 1.0), (29188, 19222, 1.0), (29188, 23977, 1.0), (29188, 31890, 1.0), (25477, 1295, 1.0), (25477, 27803, 1.0), (25477, 25679, 1.0), (25477, 9212, 1.0), (25477, 12114, 1.0), (25477, 33362, 1.0), (25477, 13638, 1.0), (25477, 15313, 1.0), (25477, 19222, 1.0), (25477, 23977, 1.0), (25477, 18163, 1.0), (25477, 31890, 1.0), (25477, 35828, 1.0), (13060, 19222, 1.0), (13060, 23977, 1.0), (5895, 11305, 1.0), (5895, 31890, 1.0), (5895, 30863, 1.0), (5895, 23977, 1.0), (8973, 23977, 1.0), (5005, 709, 1.0), (5005, 5631, 1.0), (30863, 27803, 1.0), (30863, 19222, 1.0), (30863, 23977, 1.0), (14480, 23977, 1.0), (14480, 18163, 1.0), (26639, 27803, 1.0), (26639, 5631, 1.0), (26639, 13638, 1.0), (31890, 1295, 1.0), (31890, 27803, 1.0), (31890, 2939, 1.0), (31890, 32307, 1.0), (31890, 9212, 1.0), (31890, 11305, 1.0), (31890, 13638, 1.0), (31890, 19222, 1.0), (31890, 23977, 1.0), (31890, 23998, 1.0), (31890, 25285, 1.0), (31890, 35828, 1.0), (1295, 19222, 1.0), (1295, 18163, 1.0), (1295, 27803, 1.0), (1295, 5631, 1.0), (19222, 709, 1.0), (19222, 27803, 1.0), (19222, 9212, 1.0), (19222, 10081, 1.0), (19222, 11305, 1.0), (19222, 33362, 1.0), (19222, 13638, 1.0), (19222, 14670, 1.0), (19222, 15313, 1.0), (19222, 19375, 1.0), (19222, 23977, 1.0), (19222, 35828, 1.0), (19222, 33206, 1.0), (19222, 18163, 1.0), (27803, 709, 1.0), (27803, 18520, 1.0), (27803, 69, 1.0), (27803, 15313, 1.0), (27803, 2939, 1.0), (27803, 12114, 1.0), (27803, 33206, 1.0), (27803, 4422, 1.0), (27803, 13638, 1.0), (27803, 33362, 1.0), (27803, 14670, 1.0), (27803, 23977, 1.0), (27803, 5631, 1.0), (27803, 5985, 1.0), (27803, 35828, 1.0), (27803, 10111, 1.0), (27803, 18163, 1.0), (27803, 34114, 1.0), (31009, 5631, 1.0), (31009, 13638, 1.0), (23977, 69, 1.0), (23977, 1966, 1.0), (23977, 2939, 1.0), (23977, 3147, 1.0), (23977, 4422, 1.0), (23977, 5631, 1.0), (23977, 25679, 1.0), (23977, 10111, 1.0), (23977, 9212, 1.0), (23977, 10081, 1.0), (23977, 11305, 1.0), (23977, 12114, 1.0), (23977, 15313, 1.0), (23977, 16972, 1.0), (23977, 18520, 1.0), (23977, 19375, 1.0), (23977, 17127, 1.0), (23977, 35828, 1.0), (23977, 25285, 1.0), (23977, 33206, 1.0), (11305, 13638, 1.0), (5631, 709, 1.0), (5631, 2501, 1.0), (5631, 34114, 1.0), (5631, 33362, 1.0), (5631, 9960, 1.0), (5631, 13638, 1.0), (5631, 5985, 1.0), (5631, 23998, 1.0), (5631, 37494, 1.0), (5631, 14670, 1.0), (5631, 32307, 1.0), (5631, 18163, 1.0), (5631, 36449, 1.0), (1966, 18520, 1.0), (32307, 13638, 1.0), (33206, 35828, 1.0), (23998, 13638, 1.0), (4422, 18520, 1.0), (709, 13638, 1.0), (13638, 2939, 1.0), (13638, 9212, 1.0), (13638, 10081, 1.0), (13638, 15313, 1.0), (13638, 35828, 1.0), (25679, 17127, 1.0), (17127, 9212, 1.0)]
+Initialize disjoint sets for 50 nodes
+
+Step 1:
+Consider edge (0, 23977) with weight 1.0
+Find root of 0 = 0
+Find root of 23977 = 23977
+  Union: Attach 23977 under 0 and increase rank of 0
+Edge (0, 23977) added to MST
+
+Step 2:
+Consider edge (29826, 23977) with weight 1.0
+Find root of 29826 = 29826
+Find root of 23977 = 0
+  Union: Attach 29826 under 0
+Edge (29826, 23977) added to MST
+
+Step 3:
+Consider edge (29826, 31890) with weight 1.0
+Find root of 29826 = 0
+Find root of 31890 = 31890
+  Union: Attach 31890 under 0
+Edge (29826, 31890) added to MST
+
+Step 4:
+Consider edge (29826, 18163) with weight 1.0
+Find root of 29826 = 0
+Find root of 18163 = 18163
+  Union: Attach 18163 under 0
+Edge (29826, 18163) added to MST
+
+Step 5:
+Consider edge (29188, 27803) with weight 1.0
+Find root of 29188 = 29188
+Find root of 27803 = 27803
+  Union: Attach 27803 under 29188 and increase rank of 29188
+Edge (29188, 27803) added to MST
+
+Step 6:
+Consider edge (29188, 9212) with weight 1.0
+Find root of 29188 = 29188
+Find root of 9212 = 9212
+  Union: Attach 9212 under 29188
+Edge (29188, 9212) added to MST
+
+Step 7:
+Consider edge (29188, 19222) with weight 1.0
+Find root of 29188 = 29188
+Find root of 19222 = 19222
+  Union: Attach 19222 under 29188
+Edge (29188, 19222) added to MST
+
+Step 8:
+Consider edge (29188, 23977) with weight 1.0
+Find root of 29188 = 29188
+Find root of 23977 = 0
+  Union: Attach 0 under 29188 and increase rank of 29188
+Edge (29188, 23977) added to MST
+
+Step 9:
+Consider edge (29188, 31890) with weight 1.0
+Find root of 29188 = 29188
+Find root of 31890 = 29188
+Edge (29188, 31890) creates cycle. Skip.
+
+Step 10:
+Consider edge (25477, 1295) with weight 1.0
+Find root of 25477 = 25477
+Find root of 1295 = 1295
+  Union: Attach 1295 under 25477 and increase rank of 25477
+Edge (25477, 1295) added to MST
+
+Step 11:
+Consider edge (25477, 27803) with weight 1.0
+Find root of 25477 = 25477
+Find root of 27803 = 29188
+  Union: Attach 25477 under 29188
+Edge (25477, 27803) added to MST
+
+Step 12:
+Consider edge (25477, 25679) with weight 1.0
+Find root of 25477 = 29188
+Find root of 25679 = 25679
+  Union: Attach 25679 under 29188
+Edge (25477, 25679) added to MST
+
+Step 13:
+Consider edge (25477, 9212) with weight 1.0
+Find root of 25477 = 29188
+Find root of 9212 = 29188
+Edge (25477, 9212) creates cycle. Skip.
+
+Step 14:
+Consider edge (25477, 12114) with weight 1.0
+Find root of 25477 = 29188
+Find root of 12114 = 12114
+  Union: Attach 12114 under 29188
+Edge (25477, 12114) added to MST
+
+Step 15:
+Consider edge (25477, 33362) with weight 1.0
+Find root of 25477 = 29188
+Find root of 33362 = 33362
+  Union: Attach 33362 under 29188
+Edge (25477, 33362) added to MST
+
+Step 16:
+Consider edge (25477, 13638) with weight 1.0
+Find root of 25477 = 29188
+Find root of 13638 = 13638
+  Union: Attach 13638 under 29188
+Edge (25477, 13638) added to MST
+
+Step 17:
+Consider edge (25477, 15313) with weight 1.0
+Find root of 25477 = 29188
+Find root of 15313 = 15313
+  Union: Attach 15313 under 29188
+Edge (25477, 15313) added to MST
+
+Step 18:
+Consider edge (25477, 19222) with weight 1.0
+Find root of 25477 = 29188
+Find root of 19222 = 29188
+Edge (25477, 19222) creates cycle. Skip.
+
+Step 19:
+Consider edge (25477, 23977) with weight 1.0
+Find root of 25477 = 29188
+Find root of 23977 = 29188
+Edge (25477, 23977) creates cycle. Skip.
+
+Step 20:
+Consider edge (25477, 18163) with weight 1.0
+Find root of 25477 = 29188
+Find root of 18163 = 29188
+Edge (25477, 18163) creates cycle. Skip.
+
+Step 21:
+Consider edge (25477, 31890) with weight 1.0
+Find root of 25477 = 29188
+Find root of 31890 = 29188
+Edge (25477, 31890) creates cycle. Skip.
+
+Step 22:
+Consider edge (25477, 35828) with weight 1.0
+Find root of 25477 = 29188
+Find root of 35828 = 35828
+  Union: Attach 35828 under 29188
+Edge (25477, 35828) added to MST
+
+Step 23:
+Consider edge (13060, 19222) with weight 1.0
+Find root of 13060 = 13060
+Find root of 19222 = 29188
+  Union: Attach 13060 under 29188
+Edge (13060, 19222) added to MST
+
+Step 24:
+Consider edge (13060, 23977) with weight 1.0
+Find root of 13060 = 29188
+Find root of 23977 = 29188
+Edge (13060, 23977) creates cycle. Skip.
+
+Step 25:
+Consider edge (5895, 11305) with weight 1.0
+Find root of 5895 = 5895
+Find root of 11305 = 11305
+  Union: Attach 11305 under 5895 and increase rank of 5895
+Edge (5895, 11305) added to MST
+
+Step 26:
+Consider edge (5895, 31890) with weight 1.0
+Find root of 5895 = 5895
+Find root of 31890 = 29188
+  Union: Attach 5895 under 29188
+Edge (5895, 31890) added to MST
+
+Step 27:
+Consider edge (5895, 30863) with weight 1.0
+Find root of 5895 = 29188
+Find root of 30863 = 30863
+  Union: Attach 30863 under 29188
+Edge (5895, 30863) added to MST
+
+Step 28:
+Consider edge (5895, 23977) with weight 1.0
+Find root of 5895 = 29188
+Find root of 23977 = 29188
+Edge (5895, 23977) creates cycle. Skip.
+
+Step 29:
+Consider edge (8973, 23977) with weight 1.0
+Find root of 8973 = 8973
+Find root of 23977 = 29188
+  Union: Attach 8973 under 29188
+Edge (8973, 23977) added to MST
+
+Step 30:
+Consider edge (5005, 709) with weight 1.0
+Find root of 5005 = 5005
+Find root of 709 = 709
+  Union: Attach 709 under 5005 and increase rank of 5005
+Edge (5005, 709) added to MST
+
+Step 31:
+Consider edge (5005, 5631) with weight 1.0
+Find root of 5005 = 5005
+Find root of 5631 = 5631
+  Union: Attach 5631 under 5005
+Edge (5005, 5631) added to MST
+
+Step 32:
+Consider edge (30863, 27803) with weight 1.0
+Find root of 30863 = 29188
+Find root of 27803 = 29188
+Edge (30863, 27803) creates cycle. Skip.
+
+Step 33:
+Consider edge (30863, 19222) with weight 1.0
+Find root of 30863 = 29188
+Find root of 19222 = 29188
+Edge (30863, 19222) creates cycle. Skip.
+
+Step 34:
+Consider edge (30863, 23977) with weight 1.0
+Find root of 30863 = 29188
+Find root of 23977 = 29188
+Edge (30863, 23977) creates cycle. Skip.
+
+Step 35:
+Consider edge (14480, 23977) with weight 1.0
+Find root of 14480 = 14480
+Find root of 23977 = 29188
+  Union: Attach 14480 under 29188
+Edge (14480, 23977) added to MST
+
+Step 36:
+Consider edge (14480, 18163) with weight 1.0
+Find root of 14480 = 29188
+Find root of 18163 = 29188
+Edge (14480, 18163) creates cycle. Skip.
+
+Step 37:
+Consider edge (26639, 27803) with weight 1.0
+Find root of 26639 = 26639
+Find root of 27803 = 29188
+  Union: Attach 26639 under 29188
+Edge (26639, 27803) added to MST
+
+Step 38:
+Consider edge (26639, 5631) with weight 1.0
+Find root of 26639 = 29188
+Find root of 5631 = 5005
+  Union: Attach 5005 under 29188
+Edge (26639, 5631) added to MST
+
+Step 39:
+Consider edge (26639, 13638) with weight 1.0
+Find root of 26639 = 29188
+Find root of 13638 = 29188
+Edge (26639, 13638) creates cycle. Skip.
+
+Step 40:
+Consider edge (31890, 1295) with weight 1.0
+Find root of 31890 = 29188
+Find root of 1295 = 29188
+Edge (31890, 1295) creates cycle. Skip.
+
+Step 41:
+Consider edge (31890, 27803) with weight 1.0
+Find root of 31890 = 29188
+Find root of 27803 = 29188
+Edge (31890, 27803) creates cycle. Skip.
+
+Step 42:
+Consider edge (31890, 2939) with weight 1.0
+Find root of 31890 = 29188
+Find root of 2939 = 2939
+  Union: Attach 2939 under 29188
+Edge (31890, 2939) added to MST
+
+Step 43:
+Consider edge (31890, 32307) with weight 1.0
+Find root of 31890 = 29188
+Find root of 32307 = 32307
+  Union: Attach 32307 under 29188
+Edge (31890, 32307) added to MST
+
+Step 44:
+Consider edge (31890, 9212) with weight 1.0
+Find root of 31890 = 29188
+Find root of 9212 = 29188
+Edge (31890, 9212) creates cycle. Skip.
+
+Step 45:
+Consider edge (31890, 11305) with weight 1.0
+Find root of 31890 = 29188
+Find root of 11305 = 29188
+Edge (31890, 11305) creates cycle. Skip.
+
+Step 46:
+Consider edge (31890, 13638) with weight 1.0
+Find root of 31890 = 29188
+Find root of 13638 = 29188
+Edge (31890, 13638) creates cycle. Skip.
+
+Step 47:
+Consider edge (31890, 19222) with weight 1.0
+Find root of 31890 = 29188
+Find root of 19222 = 29188
+Edge (31890, 19222) creates cycle. Skip.
+
+Step 48:
+Consider edge (31890, 23977) with weight 1.0
+Find root of 31890 = 29188
+Find root of 23977 = 29188
+Edge (31890, 23977) creates cycle. Skip.
+
+Step 49:
+Consider edge (31890, 23998) with weight 1.0
+Find root of 31890 = 29188
+Find root of 23998 = 23998
+  Union: Attach 23998 under 29188
+Edge (31890, 23998) added to MST
+
+Step 50:
+Consider edge (31890, 25285) with weight 1.0
+Find root of 31890 = 29188
+Find root of 25285 = 25285
+  Union: Attach 25285 under 29188
+Edge (31890, 25285) added to MST
+
+Step 51:
+Consider edge (31890, 35828) with weight 1.0
+Find root of 31890 = 29188
+Find root of 35828 = 29188
+Edge (31890, 35828) creates cycle. Skip.
+
+Step 52:
+Consider edge (1295, 19222) with weight 1.0
+Find root of 1295 = 29188
+Find root of 19222 = 29188
+Edge (1295, 19222) creates cycle. Skip.
+
+Step 53:
+Consider edge (1295, 18163) with weight 1.0
+Find root of 1295 = 29188
+Find root of 18163 = 29188
+Edge (1295, 18163) creates cycle. Skip.
+
+Step 54:
+Consider edge (1295, 27803) with weight 1.0
+Find root of 1295 = 29188
+Find root of 27803 = 29188
+Edge (1295, 27803) creates cycle. Skip.
+
+Step 55:
+Consider edge (1295, 5631) with weight 1.0
+Find root of 1295 = 29188
+Find root of 5631 = 29188
+Edge (1295, 5631) creates cycle. Skip.
+
+Step 56:
+Consider edge (19222, 709) with weight 1.0
+Find root of 19222 = 29188
+Find root of 709 = 29188
+Edge (19222, 709) creates cycle. Skip.
+
+Step 57:
+Consider edge (19222, 27803) with weight 1.0
+Find root of 19222 = 29188
+Find root of 27803 = 29188
+Edge (19222, 27803) creates cycle. Skip.
+
+Step 58:
+Consider edge (19222, 9212) with weight 1.0
+Find root of 19222 = 29188
+Find root of 9212 = 29188
+Edge (19222, 9212) creates cycle. Skip.
+
+Step 59:
+Consider edge (19222, 10081) with weight 1.0
+Find root of 19222 = 29188
+Find root of 10081 = 10081
+  Union: Attach 10081 under 29188
+Edge (19222, 10081) added to MST
+
+Step 60:
+Consider edge (19222, 11305) with weight 1.0
+Find root of 19222 = 29188
+Find root of 11305 = 29188
+Edge (19222, 11305) creates cycle. Skip.
+
+Step 61:
+Consider edge (19222, 33362) with weight 1.0
+Find root of 19222 = 29188
+Find root of 33362 = 29188
+Edge (19222, 33362) creates cycle. Skip.
+
+Step 62:
+Consider edge (19222, 13638) with weight 1.0
+Find root of 19222 = 29188
+Find root of 13638 = 29188
+Edge (19222, 13638) creates cycle. Skip.
+
+Step 63:
+Consider edge (19222, 14670) with weight 1.0
+Find root of 19222 = 29188
+Find root of 14670 = 14670
+  Union: Attach 14670 under 29188
+Edge (19222, 14670) added to MST
+
+Step 64:
+Consider edge (19222, 15313) with weight 1.0
+Find root of 19222 = 29188
+Find root of 15313 = 29188
+Edge (19222, 15313) creates cycle. Skip.
+
+Step 65:
+Consider edge (19222, 19375) with weight 1.0
+Find root of 19222 = 29188
+Find root of 19375 = 19375
+  Union: Attach 19375 under 29188
+Edge (19222, 19375) added to MST
+
+Step 66:
+Consider edge (19222, 23977) with weight 1.0
+Find root of 19222 = 29188
+Find root of 23977 = 29188
+Edge (19222, 23977) creates cycle. Skip.
+
+Step 67:
+Consider edge (19222, 35828) with weight 1.0
+Find root of 19222 = 29188
+Find root of 35828 = 29188
+Edge (19222, 35828) creates cycle. Skip.
+
+Step 68:
+Consider edge (19222, 33206) with weight 1.0
+Find root of 19222 = 29188
+Find root of 33206 = 33206
+  Union: Attach 33206 under 29188
+Edge (19222, 33206) added to MST
+
+Step 69:
+Consider edge (19222, 18163) with weight 1.0
+Find root of 19222 = 29188
+Find root of 18163 = 29188
+Edge (19222, 18163) creates cycle. Skip.
+
+Step 70:
+Consider edge (27803, 709) with weight 1.0
+Find root of 27803 = 29188
+Find root of 709 = 29188
+Edge (27803, 709) creates cycle. Skip.
+
+Step 71:
+Consider edge (27803, 18520) with weight 1.0
+Find root of 27803 = 29188
+Find root of 18520 = 18520
+  Union: Attach 18520 under 29188
+Edge (27803, 18520) added to MST
+
+Step 72:
+Consider edge (27803, 69) with weight 1.0
+Find root of 27803 = 29188
+Find root of 69 = 69
+  Union: Attach 69 under 29188
+Edge (27803, 69) added to MST
+
+Step 73:
+Consider edge (27803, 15313) with weight 1.0
+Find root of 27803 = 29188
+Find root of 15313 = 29188
+Edge (27803, 15313) creates cycle. Skip.
+
+Step 74:
+Consider edge (27803, 2939) with weight 1.0
+Find root of 27803 = 29188
+Find root of 2939 = 29188
+Edge (27803, 2939) creates cycle. Skip.
+
+Step 75:
+Consider edge (27803, 12114) with weight 1.0
+Find root of 27803 = 29188
+Find root of 12114 = 29188
+Edge (27803, 12114) creates cycle. Skip.
+
+Step 76:
+Consider edge (27803, 33206) with weight 1.0
+Find root of 27803 = 29188
+Find root of 33206 = 29188
+Edge (27803, 33206) creates cycle. Skip.
+
+Step 77:
+Consider edge (27803, 4422) with weight 1.0
+Find root of 27803 = 29188
+Find root of 4422 = 4422
+  Union: Attach 4422 under 29188
+Edge (27803, 4422) added to MST
+
+Step 78:
+Consider edge (27803, 13638) with weight 1.0
+Find root of 27803 = 29188
+Find root of 13638 = 29188
+Edge (27803, 13638) creates cycle. Skip.
+
+Step 79:
+Consider edge (27803, 33362) with weight 1.0
+Find root of 27803 = 29188
+Find root of 33362 = 29188
+Edge (27803, 33362) creates cycle. Skip.
+
+Step 80:
+Consider edge (27803, 14670) with weight 1.0
+Find root of 27803 = 29188
+Find root of 14670 = 29188
+Edge (27803, 14670) creates cycle. Skip.
+
+Step 81:
+Consider edge (27803, 23977) with weight 1.0
+Find root of 27803 = 29188
+Find root of 23977 = 29188
+Edge (27803, 23977) creates cycle. Skip.
+
+Step 82:
+Consider edge (27803, 5631) with weight 1.0
+Find root of 27803 = 29188
+Find root of 5631 = 29188
+Edge (27803, 5631) creates cycle. Skip.
+
+Step 83:
+Consider edge (27803, 5985) with weight 1.0
+Find root of 27803 = 29188
+Find root of 5985 = 5985
+  Union: Attach 5985 under 29188
+Edge (27803, 5985) added to MST
+
+Step 84:
+Consider edge (27803, 35828) with weight 1.0
+Find root of 27803 = 29188
+Find root of 35828 = 29188
+Edge (27803, 35828) creates cycle. Skip.
+
+Step 85:
+Consider edge (27803, 10111) with weight 1.0
+Find root of 27803 = 29188
+Find root of 10111 = 10111
+  Union: Attach 10111 under 29188
+Edge (27803, 10111) added to MST
+
+Step 86:
+Consider edge (27803, 18163) with weight 1.0
+Find root of 27803 = 29188
+Find root of 18163 = 29188
+Edge (27803, 18163) creates cycle. Skip.
+
+Step 87:
+Consider edge (27803, 34114) with weight 1.0
+Find root of 27803 = 29188
+Find root of 34114 = 34114
+  Union: Attach 34114 under 29188
+Edge (27803, 34114) added to MST
+
+Step 88:
+Consider edge (31009, 5631) with weight 1.0
+Find root of 31009 = 31009
+Find root of 5631 = 29188
+  Union: Attach 31009 under 29188
+Edge (31009, 5631) added to MST
+
+Step 89:
+Consider edge (31009, 13638) with weight 1.0
+Find root of 31009 = 29188
+Find root of 13638 = 29188
+Edge (31009, 13638) creates cycle. Skip.
+
+Step 90:
+Consider edge (23977, 69) with weight 1.0
+Find root of 23977 = 29188
+Find root of 69 = 29188
+Edge (23977, 69) creates cycle. Skip.
+
+Step 91:
+Consider edge (23977, 1966) with weight 1.0
+Find root of 23977 = 29188
+Find root of 1966 = 1966
+  Union: Attach 1966 under 29188
+Edge (23977, 1966) added to MST
+
+Step 92:
+Consider edge (23977, 2939) with weight 1.0
+Find root of 23977 = 29188
+Find root of 2939 = 29188
+Edge (23977, 2939) creates cycle. Skip.
+
+Step 93:
+Consider edge (23977, 3147) with weight 1.0
+Find root of 23977 = 29188
+Find root of 3147 = 3147
+  Union: Attach 3147 under 29188
+Edge (23977, 3147) added to MST
+
+Step 94:
+Consider edge (23977, 4422) with weight 1.0
+Find root of 23977 = 29188
+Find root of 4422 = 29188
+Edge (23977, 4422) creates cycle. Skip.
+
+Step 95:
+Consider edge (23977, 5631) with weight 1.0
+Find root of 23977 = 29188
+Find root of 5631 = 29188
+Edge (23977, 5631) creates cycle. Skip.
+
+Step 96:
+Consider edge (23977, 25679) with weight 1.0
+Find root of 23977 = 29188
+Find root of 25679 = 29188
+Edge (23977, 25679) creates cycle. Skip.
+
+Step 97:
+Consider edge (23977, 10111) with weight 1.0
+Find root of 23977 = 29188
+Find root of 10111 = 29188
+Edge (23977, 10111) creates cycle. Skip.
+
+Step 98:
+Consider edge (23977, 9212) with weight 1.0
+Find root of 23977 = 29188
+Find root of 9212 = 29188
+Edge (23977, 9212) creates cycle. Skip.
+
+Step 99:
+Consider edge (23977, 10081) with weight 1.0
+Find root of 23977 = 29188
+Find root of 10081 = 29188
+Edge (23977, 10081) creates cycle. Skip.
+
+Step 100:
+Consider edge (23977, 11305) with weight 1.0
+Find root of 23977 = 29188
+Find root of 11305 = 29188
+Edge (23977, 11305) creates cycle. Skip.
+
+Step 101:
+Consider edge (23977, 12114) with weight 1.0
+Find root of 23977 = 29188
+Find root of 12114 = 29188
+Edge (23977, 12114) creates cycle. Skip.
+
+Step 102:
+Consider edge (23977, 15313) with weight 1.0
+Find root of 23977 = 29188
+Find root of 15313 = 29188
+Edge (23977, 15313) creates cycle. Skip.
+
+Step 103:
+Consider edge (23977, 16972) with weight 1.0
+Find root of 23977 = 29188
+Find root of 16972 = 16972
+  Union: Attach 16972 under 29188
+Edge (23977, 16972) added to MST
+
+Step 104:
+Consider edge (23977, 18520) with weight 1.0
+Find root of 23977 = 29188
+Find root of 18520 = 29188
+Edge (23977, 18520) creates cycle. Skip.
+
+Step 105:
+Consider edge (23977, 19375) with weight 1.0
+Find root of 23977 = 29188
+Find root of 19375 = 29188
+Edge (23977, 19375) creates cycle. Skip.
+
+Step 106:
+Consider edge (23977, 17127) with weight 1.0
+Find root of 23977 = 29188
+Find root of 17127 = 17127
+  Union: Attach 17127 under 29188
+Edge (23977, 17127) added to MST
+
+Step 107:
+Consider edge (23977, 35828) with weight 1.0
+Find root of 23977 = 29188
+Find root of 35828 = 29188
+Edge (23977, 35828) creates cycle. Skip.
+
+Step 108:
+Consider edge (23977, 25285) with weight 1.0
+Find root of 23977 = 29188
+Find root of 25285 = 29188
+Edge (23977, 25285) creates cycle. Skip.
+
+Step 109:
+Consider edge (23977, 33206) with weight 1.0
+Find root of 23977 = 29188
+Find root of 33206 = 29188
+Edge (23977, 33206) creates cycle. Skip.
+
+Step 110:
+Consider edge (11305, 13638) with weight 1.0
+Find root of 11305 = 29188
+Find root of 13638 = 29188
+Edge (11305, 13638) creates cycle. Skip.
+
+Step 111:
+Consider edge (5631, 709) with weight 1.0
+Find root of 5631 = 29188
+Find root of 709 = 29188
+Edge (5631, 709) creates cycle. Skip.
+
+Step 112:
+Consider edge (5631, 2501) with weight 1.0
+Find root of 5631 = 29188
+Find root of 2501 = 2501
+  Union: Attach 2501 under 29188
+Edge (5631, 2501) added to MST
+
+Step 113:
+Consider edge (5631, 34114) with weight 1.0
+Find root of 5631 = 29188
+Find root of 34114 = 29188
+Edge (5631, 34114) creates cycle. Skip.
+
+Step 114:
+Consider edge (5631, 33362) with weight 1.0
+Find root of 5631 = 29188
+Find root of 33362 = 29188
+Edge (5631, 33362) creates cycle. Skip.
+
+Step 115:
+Consider edge (5631, 9960) with weight 1.0
+Find root of 5631 = 29188
+Find root of 9960 = 9960
+  Union: Attach 9960 under 29188
+Edge (5631, 9960) added to MST
+
+Step 116:
+Consider edge (5631, 13638) with weight 1.0
+Find root of 5631 = 29188
+Find root of 13638 = 29188
+Edge (5631, 13638) creates cycle. Skip.
+
+Step 117:
+Consider edge (5631, 5985) with weight 1.0
+Find root of 5631 = 29188
+Find root of 5985 = 29188
+Edge (5631, 5985) creates cycle. Skip.
+
+Step 118:
+Consider edge (5631, 23998) with weight 1.0
+Find root of 5631 = 29188
+Find root of 23998 = 29188
+Edge (5631, 23998) creates cycle. Skip.
+
+Step 119:
+Consider edge (5631, 37494) with weight 1.0
+Find root of 5631 = 29188
+Find root of 37494 = 37494
+  Union: Attach 37494 under 29188
+Edge (5631, 37494) added to MST
+
+Step 120:
+Consider edge (5631, 14670) with weight 1.0
+Find root of 5631 = 29188
+Find root of 14670 = 29188
+Edge (5631, 14670) creates cycle. Skip.
+
+Step 121:
+Consider edge (5631, 32307) with weight 1.0
+Find root of 5631 = 29188
+Find root of 32307 = 29188
+Edge (5631, 32307) creates cycle. Skip.
+
+Step 122:
+Consider edge (5631, 18163) with weight 1.0
+Find root of 5631 = 29188
+Find root of 18163 = 29188
+Edge (5631, 18163) creates cycle. Skip.
+
+Step 123:
+Consider edge (5631, 36449) with weight 1.0
+Find root of 5631 = 29188
+Find root of 36449 = 36449
+  Union: Attach 36449 under 29188
+Edge (5631, 36449) added to MST
+MST complete. Breaking.

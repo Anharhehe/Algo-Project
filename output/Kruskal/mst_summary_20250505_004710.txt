@@ -1,0 +1,36 @@
+Minimum Spanning Tree Analysis (Kruskal's Algorithm)
+Date: 2025-05-05 00:47:11
+
+Original Graph: 30 nodes, 52 edges
+MST: 30 nodes, 28 edges
+Total MST Weight: 28
+
+Edges in MST:
+1. 0 -- 23977 (weight: 1)
+2. 1 -- 2370 (weight: 1)
+3. 1 -- 14683 (weight: 1)
+4. 1 -- 20363 (weight: 1)
+5. 1 -- 21142 (weight: 1)
+6. 1 -- 23830 (weight: 1)
+7. 1 -- 29982 (weight: 1)
+8. 1 -- 34035 (weight: 1)
+9. 1 -- 34526 (weight: 1)
+10. 3 -- 3358 (weight: 1)
+11. 3 -- 4950 (weight: 1)
+12. 3 -- 5916 (weight: 1)
+13. 3 -- 18029 (weight: 1)
+14. 3 -- 34935 (weight: 1)
+15. 4 -- 2865 (weight: 1)
+16. 4 -- 9342 (weight: 1)
+17. 5 -- 27803 (weight: 1)
+18. 6 -- 17647 (weight: 1)
+19. 6 -- 18612 (weight: 1)
+20. 6 -- 18876 (weight: 1)
+21. 6 -- 27803 (weight: 1)
+22. 6 -- 31890 (weight: 1)
+23. 6067 -- 20183 (weight: 1)
+24. 19720 -- 6067 (weight: 1)
+25. 19720 -- 18876 (weight: 1)
+26. 20363 -- 27803 (weight: 1)
+27. 27803 -- 5916 (weight: 1)
+28. 27803 -- 23977 (weight: 1)

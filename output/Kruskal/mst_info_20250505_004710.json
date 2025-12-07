@@ -1,0 +1,154 @@
+{
+  "original_graph": {
+    "nodes": 30,
+    "edges": 52
+  },
+  "mst": {
+    "nodes": 30,
+    "edges": 28,
+    "total_weight": 28
+  },
+  "edges_in_mst": [
+    {
+      "from": 0,
+      "to": 23977,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 2370,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 14683,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 20363,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 21142,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 23830,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 29982,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 34035,
+      "weight": 1
+    },
+    {
+      "from": 1,
+      "to": 34526,
+      "weight": 1
+    },
+    {
+      "from": 3,
+      "to": 3358,
+      "weight": 1
+    },
+    {
+      "from": 3,
+      "to": 4950,
+      "weight": 1
+    },
+    {
+      "from": 3,
+      "to": 5916,
+      "weight": 1
+    },
+    {
+      "from": 3,
+      "to": 18029,
+      "weight": 1
+    },
+    {
+      "from": 3,
+      "to": 34935,
+      "weight": 1
+    },
+    {
+      "from": 4,
+      "to": 2865,
+      "weight": 1
+    },
+    {
+      "from": 4,
+      "to": 9342,
+      "weight": 1
+    },
+    {
+      "from": 5,
+      "to": 27803,
+      "weight": 1
+    },
+    {
+      "from": 6,
+      "to": 17647,
+      "weight": 1
+    },
+    {
+      "from": 6,
+      "to": 18612,
+      "weight": 1
+    },
+    {
+      "from": 6,
+      "to": 18876,
+      "weight": 1
+    },
+    {
+      "from": 6,
+      "to": 27803,
+      "weight": 1
+    },
+    {
+      "from": 6,
+      "to": 31890,
+      "weight": 1
+    },
+    {
+      "from": 6067,
+      "to": 20183,
+      "weight": 1
+    },
+    {
+      "from": 19720,
+      "to": 6067,
+      "weight": 1
+    },
+    {
+      "from": 19720,
+      "to": 18876,
+      "weight": 1
+    },
+    {
+      "from": 20363,
+      "to": 27803,
+      "weight": 1
+    },
+    {
+      "from": 27803,
+      "to": 5916,
+      "weight": 1
+    },
+    {
+      "from": 27803,
+      "to": 23977,
+      "weight": 1
+    }
+  ],
+  "timestamp": "20250505_004710"
+}

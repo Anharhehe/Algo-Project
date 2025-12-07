@@ -1,0 +1,9 @@
+Minimum Spanning Tree Analysis
+Date: 2025-05-05 00:34:58
+
+Original Graph: 20 nodes, 21 edges
+MST: 2 nodes, 1 edges
+Total MST Weight: 1
+
+Edges in MST:
+1. 0 -- 23977 (weight: 1)

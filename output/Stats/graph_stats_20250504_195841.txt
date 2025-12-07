@@ -1,0 +1,19 @@
+Graph Statistics Report
+==============================
+Generated at: 2025-05-04 19:58:41.105255
+
+Comparison Against: 10 nodes
+==============================
+
+Num Nodes: 37700
+Num Edges: 289003
+Density: 0.0004066878203117068
+Avg Degree: 15.331724137931035
+Max Degree: 9458
+Num Connected Components: 1
+Diameter: Skipped (graph too large)
+Avg Clustering: Skipped (graph too large)
+Expected Edges: 0
+Expected Avg Degree: 0.0
+Node Ratio: 3770.0
+Expected Diameter: ~0
